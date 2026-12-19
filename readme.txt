@@ -1,7 +1,7 @@
 === Zoho Payments for WooCommerce ===
 Contributors: zohopayments
-Tags: woocommerce, zoho payments, payment gateway, upi, checkout
-Requires at least: 6.0
+Tags: woocommerce, zoho payments, payment gateway, upi, zoho pay
+Requires at least: 5.8
 Tested up to: 7.2
 Requires PHP: 7.4
 Stable tag: 1.0
@@ -45,7 +45,7 @@ This plugin connects to external Zoho Payments services to authenticate your mer
 
 = Source Code =
 
-The full source code and readable, unminified source files for all bundled minified assets (`assets/admin.css`, `assets/admin.js`, `assets/blocks.js` and `assets/checkout.js`) are maintained publicly on GitHub:
+The full source code and readable, unminified source files for all bundled minified assets (`assets/admin.css`, `assets/admin.js`, `assets/blocks.js`, and `assets/checkout.js`) are included directly in this plugin alongside the minified runtime files (`*.min.css`, `*.min.js`) and maintained publicly on GitHub:
 
 * GitHub Repository: [https://github.com/vistavisuals/zohopayments-for-woocommerce](https://github.com/vistavisuals/zohopayments-for-woocommerce)
 
@@ -86,3 +86,8 @@ No. Uninstalling removes only Zoho Payments settings, OAuth tokens, and plugin t
 * On-demand OAuth 2.0 token caching with mutex locking and automatic 401 retry.
 * Embedded Zoho Payments checkout widget for Classic and Block Checkout.
 * WooCommerce HPOS compatibility, admin refunds, and HMAC-SHA256 webhook verification.
+
+== Upgrade Notice ==
+
+= 1.0 =
+Initial production release of Zoho Payments for WooCommerce.

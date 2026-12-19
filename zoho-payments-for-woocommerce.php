@@ -1,12 +1,12 @@
 <?php
 /**
  * Plugin Name: Zoho Payments for WooCommerce
- * Plugin URI: https://github.com/vistavisuals/zohopayments-for-woocommerce
- * Description: Production-grade Zoho Payments gateway for WooCommerce (India & US editions) with on-demand OAuth token caching, embedded checkout, HPOS & Block Checkout support.
+ * Plugin URI: https://www.zoho.com/payments
+ * Description: Zoho Payments gateway for WooCommerce (India & US editions).
  * Author: Zoho Payments
  * Author URI: https://www.zoho.com/payments/
  * Version: 1.0
- * Requires at least: 6.0
+ * Requires at least: 5.8
  * Requires PHP: 7.4
  * WC requires at least: 7.0
  * WC tested up to: 11.4
